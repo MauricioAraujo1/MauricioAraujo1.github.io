@@ -19,7 +19,7 @@ const dictionary = {
     meta: {
       title: 'Maurício Araújo · Engenheiro de Software Backend',
       description:
-        'Portfólio de Maurício Araújo, engenheiro de software backend (Node.js, TypeScript, NestJS) em Manaus.',
+        'Portfólio de Maurício Araújo, engenheiro de software backend (Java, Kotlin, Spring Boot, Node.js) em Manaus.',
       locale: 'pt_BR',
       image: '/og/pt.png',
       imageAlt: 'Maurício Araújo, Engenheiro de Software Backend, ao lado de um farol aceso à noite',
@@ -38,7 +38,7 @@ const dictionary = {
       location: 'Manaus/AM, Brasil  ·  Remoto',
       role: 'Engenheiro de Software Backend',
       summary:
-        'Node.js, TypeScript e NestJS. 5+ anos construindo sistemas de pagamento, cobrança e dados em escala.',
+        'Java, Kotlin, Spring Boot e Node.js. 5+ anos projetando, testando e operando serviços backend em produção, com foco em desempenho, escalabilidade e resiliência.',
       cta: 'Acender o farol',
       hint: 'ou role para girar a luz ↓',
     },
@@ -100,7 +100,7 @@ const dictionary = {
     meta: {
       title: 'Maurício Araújo · Backend Software Engineer',
       description:
-        'Portfolio of Maurício Araújo, backend software engineer (Node.js, TypeScript, NestJS) based in Manaus, Brazil.',
+        'Portfolio of Maurício Araújo, backend software engineer (Java, Kotlin, Spring Boot, Node.js) based in Manaus, Brazil.',
       locale: 'en_US',
       image: '/og/en.png',
       imageAlt: 'Maurício Araújo, Backend Software Engineer, next to a lit lighthouse at night',
@@ -119,7 +119,7 @@ const dictionary = {
       location: 'Manaus, Brazil  ·  Remote',
       role: 'Backend Software Engineer',
       summary:
-        'Node.js, TypeScript and NestJS. 5+ years building payment, billing and data-heavy systems.',
+        'Java, Kotlin, Spring Boot and Node.js. 5+ years designing, testing and running backend services in production, focused on performance, scalability and resilience.',
       cta: 'Light the beacon',
       hint: 'or scroll to turn the light ↓',
     },
