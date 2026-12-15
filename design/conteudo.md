@@ -4,15 +4,15 @@ Fontes: LinkedIn (prints de 05/11/2026) e API pública do GitHub (MauricioAraujo
 
 ## 00 · Início (luz apagada)
 - Nome: **Maurício Araújo**
-- PT: Engenheiro de Software Backend · Node.js, TypeScript, NestJS
-- EN: Backend Software Engineer · Node.js, TypeScript, NestJS
-- Linha de apoio PT: 5+ anos construindo sistemas de pagamento, cobrança e dados em escala.
-- Linha de apoio EN: 5+ years building payment, billing and data-heavy systems.
+- PT: Engenheiro de Software Backend · Java, Kotlin, Spring Boot, Node.js
+- EN: Backend Software Engineer · Java, Kotlin, Spring Boot, Node.js
+- Linha de apoio PT: 5+ anos projetando, testando e operando serviços backend em produção, com foco em desempenho, escalabilidade e resiliência.
+- Linha de apoio EN: 5+ years designing, testing and running backend services in production, focused on performance, scalability and resilience.
 - Botão PT: acender o farol · EN: light the beacon
 - Local: Manaus/AM, Brasil · remoto
 
 ## 01 · Stack (rumo 300°, boias)
-Node.js · TypeScript · NestJS · PostgreSQL · Redis · RabbitMQ · Docker · AWS · Next.js / React · React Native · Python · LLMs (OpenAI, AWS Bedrock)
+Java · Kotlin · Spring Boot · Node.js / NestJS · TypeScript · PostgreSQL · Redis · MongoDB · RabbitMQ · AWS · Docker · LLMs (OpenAI, AWS Bedrock)
 
 ## 02 · Projetos (rumo 270°, barcos)
 Descrições tiradas dos READMEs (lidos em 05/11/2026). Seleção aprovada pelo Maurício.
@@ -47,8 +47,8 @@ Ficaram de fora por falta de README: mega-solar ("Estação Mega Solar", demo em
 | 2023 | TCL SEMP: primeiro app mobile interno da fábrica e serviços com RabbitMQ | TCL SEMP: the plant's first internal mobile app, RabbitMQ services |
 | 2023 | MBA em Engenharia de Software, Uninorte (2023–2024) | MBA in Software Engineering, Uninorte |
 | 2024 | digitalview.mz (Moçambique, remoto): CRM para corretoras de seguros | digitalview.mz (Mozambique, remote): CRM for insurance brokers |
-| 2024 | Instituto Conecthus: Microsoft AD + RBAC, plataforma de treinamento para a Foxconn | Conecthus Institute: Microsoft AD + RBAC, training platform for Foxconn |
-| 2026 | Tarkuss Brasil: consultas 97% mais rápidas em 17M+ linhas, IA com RAG | Tarkuss Brasil: 97% faster queries on 17M+ rows, RAG-based AI service |
+| 2024 | Instituto Conecthus: serviços em Java e Spring Boot, Microsoft AD + RBAC, plataforma de treinamento para a Foxconn | Conecthus Institute: Java and Spring Boot services, Microsoft AD + RBAC, training platform for Foxconn |
+| 2026 | Tarkuss Brasil (Sênior): consultas 97% mais rápidas em 17M+ linhas, backend em Kotlin e Spring Boot, IA com RAG em produção | Tarkuss Brasil (Senior): 97% faster queries on 17M+ rows, Kotlin and Spring Boot backend, RAG-based AI in production |
 
 ## 05 · Contato (lâmpada em Morse)
 - PT: Envie um sinal · EN: Send a signal
