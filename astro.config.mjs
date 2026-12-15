@@ -2,8 +2,8 @@
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({
-  // Troque pelo domínio final antes do deploy (usado em canonical/hreflang).
-  site: 'https://mauricioaraujo1.github.io',
+  // Domínio de produção (VPS): usado em canonical, hreflang e nas URLs absolutas das imagens og.
+  site: 'https://araujow.tech',
   i18n: {
     locales: ['pt', 'en'],
     defaultLocale: 'pt',

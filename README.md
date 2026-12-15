@@ -90,7 +90,7 @@ Os scripts não desenham nada: só mudam estado. Assim a aparência fica toda no
 - o perfil (`api.github.com/users/:user`): repositórios e seguidores;
 - o calendário de contribuições (`github.com/users/:user/contributions`): o céu de estrelas e o total.
 
-Se a rede falhar, o build não quebra: usa os últimos números conhecidos e esconde o céu. Para manter os dados atualizados, configure um rebuild diário no deploy, por exemplo com Vercel Cron ou um GitHub Action agendado.
+Se a rede falhar, o build não quebra: usa os últimos números conhecidos e esconde o céu. Para manter os dados atualizados, o site é reconstruído todo dia: na VPS (`araujow.tech`), um cron às 06:00 UTC roda `/opt/apps/deploy-portfolio.sh` (`git pull` + build); no GitHub Pages, o `schedule` de `.github/workflows/deploy.yml` faz o mesmo.
 
 ## Acessibilidade
 
